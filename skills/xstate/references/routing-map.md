@@ -51,6 +51,7 @@ Load the file matching the user's question.
 | Inspection                                               | `docs/inspection.mdx`                     |
 | Installation                                             | `docs/installation.mdx`                   |
 | Invoke                                                   | `docs/invoke.mdx`                         |
+| Model-based testing                                      | `docs/model-based-testing.mdx`            |
 | Observable Actors                                        | `docs/observable-actors.mdx`              |
 | Output                                                   | `docs/output.mdx`                         |
 | Packages                                                 | `docs/packages/index.mdx`                 |

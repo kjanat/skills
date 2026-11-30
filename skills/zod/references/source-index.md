@@ -6,7 +6,7 @@ Canonical sources and version pins for vendored content.
 
 | Source                                              | Ref    | Resolved       | Sync date  |
 | --------------------------------------------------- | ------ | -------------- | ---------- |
-| [colinhacks/zod](https://github.com/colinhacks/zod) | `main` | `d40c32991043` | 2026-11-23 |
+| [colinhacks/zod](https://github.com/colinhacks/zod) | `main` | `d40c32991043` | 2026-11-30 |
 
 ## Vendored subtree
 
