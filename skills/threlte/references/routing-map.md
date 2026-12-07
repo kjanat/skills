@@ -3,7 +3,7 @@
 Auto-generated from vendored doc frontmatter. Topic → doc file.
 Load the file matching the user's question.
 
-Pinned to commit `b91e773e3bc9`.
+Pinned to commit `849390fd33ce`.
 
 ## Learn: Getting Started
 

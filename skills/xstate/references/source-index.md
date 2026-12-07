@@ -6,8 +6,8 @@ Canonical sources and version pins for vendored content.
 
 | Source                                              | Ref    | Resolved       | Date       |
 | --------------------------------------------------- | ------ | -------------- | ---------- |
-| [statelyai/docs](https://github.com/statelyai/docs) | `main` | `b26d0ad46f25` | 2026-11-30 |
-| [xstate npm](https://www.npmjs.com/package/xstate)  | `5`    | `5.33.4`       | 2026-11-30 |
+| [statelyai/docs](https://github.com/statelyai/docs) | `main` | `577911e8ae62` | 2026-12-07 |
+| [xstate npm](https://www.npmjs.com/package/xstate)  | `5`    | `5.33.5`       | 2026-12-07 |
 
 ## External references (not vendored)
 
@@ -21,12 +21,12 @@ Canonical sources and version pins for vendored content.
 bash scripts/sync-docs.sh
 
 # Pin specific versions
-bash scripts/sync-docs.sh --xstate-version 5.33.4 --docs-ref b26d0ad46f25
+bash scripts/sync-docs.sh --xstate-version 5.33.5 --docs-ref 577911e8ae62
 ```
 
 ## Vendored layout
 
-- `docs/` — narrative MDX from statelyai/docs (136 files)
+- `docs/` — narrative MDX from statelyai/docs (142 files)
 - `api/` — TypeScript declarations from xstate npm (59 .d.ts files)
 - `api/package.json` — package exports map
 

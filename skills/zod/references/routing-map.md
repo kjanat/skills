@@ -1,7 +1,7 @@
 # Routing Map
 
 Auto-generated from vendored Zod docs frontmatter. Topic to exact doc path.
-Pinned to commit `d40c32991043`.
+Pinned to commit `9758cb66f47e`.
 
 ## Core usage
 
